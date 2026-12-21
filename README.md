@@ -1,6 +1,6 @@
 # Hi, I'm Nikhil 👋
 
-### Aspiring Edge AI & IoT Engineer | Computer Engineering Student
+### Aspiring  AI & IoT Engineer | Computer Engineering Student
 
 I'm a Computer Engineering student interested in building intelligent systems that combine **Machine Learning, Embedded Systems, and IoT**.
 
@@ -8,7 +8,7 @@ I enjoy exploring how AI can move beyond cloud-based applications and work direc
 
 ### Areas of Interest
 
-- Edge AI and On-Device Machine Learning
+- AI and On-Device Machine Learning
 - Internet of Things (IoT)
 - Embedded Systems and Robotics
 - Machine Learning and Computer Vision
